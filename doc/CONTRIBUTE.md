@@ -8,7 +8,7 @@ Contributions of all kinds are welcome: bug fixes, clearer documentation, new te
 
 ## Contribution Steps
 
-1. **Open an issue first** in the matching repository (`atome-core`, `atome-ndgen`, `atome-results`, or `.github`) to discuss your idea before making big changes.
+1. **Open an issue first** in the matching repository (`atome-core`, `atome-nuclear`, `atome-ndgen`, `atome-results`, or `.github`) to discuss your idea before making big changes.
 2. **Keep pull requests focused** so they are easy to read and review.
 3. **Justify physics and math changes** with clear reasoning, proofs, or references to published literature.
 4. **Verify your changes** by running the repository tests, formatting checks, and linters before opening a pull request.

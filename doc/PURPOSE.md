@@ -27,4 +27,4 @@ Most nuclear reactor physics and data-processing software still relies on Fortra
 3. **Prove critical logic mathematically:**
    - Test everything continuously and use formal verification tools (**Creusot** and **Kani**) to prove core indexing, bounds, and mathematical invariants.
 4. **Become self-contained:**
-   - Build an autonomous deterministic workflow from raw nuclear data (`atome-ndgen`) to full-core simulation (`atome-core`), while keeping **OpenMC** strictly as an independent external reference to double-check our numbers.
+   - Build an autonomous deterministic workflow from raw nuclear data (`atome-ndgen`) to full-core simulation (`atome-nuclear`, built on `atome-core`), while keeping **OpenMC** strictly as an independent external reference to double-check our numbers.

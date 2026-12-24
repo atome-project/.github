@@ -8,7 +8,7 @@ Toutes les contributions sont les bienvenues : corrections de bugs, amélioratio
 
 ## Comment participer
 
-1. **Ouvrez d'abord une issue** dans le dépôt concerné (`atome-core`, `atome-ndgen`, `atome-results` ou `.github`) pour discuter de votre idée avant de lancer un gros chantier.
+1. **Ouvrez d'abord une issue** dans le dépôt concerné (`atome-core`, `atome-nuclear`, `atome-ndgen`, `atome-results` ou `.github`) pour discuter de votre idée avant de lancer un gros chantier.
 2. **Gardez des pull requests ciblées** pour faciliter la relecture.
 3. **Justifiez tout changement physique ou mathématique** par un raisonnement clair, une preuve ou une référence bibliographique.
 4. **Vérifiez vos modifications** en exécutant les tests, le formatage et les linters du dépôt avant de soumettre votre pull request.

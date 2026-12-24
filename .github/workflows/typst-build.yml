@@ -1,0 +1,18 @@
+# SPDX-License-Identifier: MIT
+name: Reusable Typst Build
+on:
+  workflow_call:
+    inputs:
+      entry:
+        required: true
+        type: string
+      root:
+        default: "."
+        type: string
+jobs:
+  compile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: typst-community/setup-typst@v4
+      - run: typst compile --root "${{ inputs.root }}" "${{ inputs.entry }}" out.pdf

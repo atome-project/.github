@@ -8,7 +8,7 @@ Ce projet utilise des outils d'intelligence artificielle pour aider à rédiger,
 
 Tous les choix d'architecture, les modèles physiques, les équations et les règles de vérification restent strictement sous contrôle humain. Chaque changement doit passer les tests automatisés, les vérifications formelles ou les comparaisons avec la littérature scientifique et des outils de référence indépendants. Pour faire court : utilisez l'IA autant que vous voulez, mais vous restez seul responsable de votre code.
 
-Nous remercions **Google DeepMind** et **Gemini** pour les modèles et l'assistance qui ont permis d'accélérer ce développement.
+Nous remercions **Google DeepMind** (**Gemini**) et **Mistral AI** pour les modèles et l'assistance qui ont permis d'accélérer ce développement.
 
 ---
 

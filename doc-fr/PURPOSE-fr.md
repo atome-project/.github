@@ -27,4 +27,4 @@ La plupart des logiciels de physique des réacteurs et de traitement des donnée
 3. **Prouver mathématiquement le code critique :**
    - Tout tester en continu et utiliser la vérification formelle (**Creusot** et **Kani**) pour prouver les invariants mathématiques, les bornes et l'indexation mémoire.
 4. **Devenir autonome :**
-   - Construire une chaîne déterministe complète des données nucléaires brutes (`atome-ndgen`) jusqu'au calcul cœur (`atome-core`), tout en gardant **OpenMC** comme référence externe indépendante pour recouper nos résultats.
+   - Construire une chaîne déterministe complète des données nucléaires brutes (`atome-ndgen`) jusqu'au calcul cœur (`atome-nuclear`, construit sur `atome-core`), tout en gardant **OpenMC** comme référence externe indépendante pour recouper nos résultats.

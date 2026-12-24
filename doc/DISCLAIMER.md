@@ -8,7 +8,7 @@ This project uses AI tools to help draft, format, refactor, and review parts of 
 
 All architecture choices, physical models, equations, and verification rules stay strictly under human control. Every change must pass automated tests, formal proof checks, or comparisons against published scientific literature and independent reference tools. Long story short: use AI all you want, but you are solely responsible for your code.
 
-We thank **Google DeepMind** and **Gemini** for the AI models and coding assistance that helped accelerate this work.
+We thank **Google DeepMind** (**Gemini**) and **Mistral AI** for the AI models and coding assistance that helped accelerate this work.
 
 ---
 
